@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wi-Fi Password Security Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Wi-Fi Password Security Checker</h1>
+            <p class="subtitle">Test your Wi-Fi password strength and learn how to protect your network from attacks</p>
+        </header>
+
+        <main class="main-content">
+            <div class="password-section">
+                <div class="form-group">
+                    <label for="password-input" class="form-label">Enter Your Wi-Fi Password</label>
+                    <div class="password-input-container">
+                        <input 
+                            type="password" 
+                            id="password-input" 
+                            class="form-control password-input" 
+                            placeholder="Enter your Wi-Fi password"
+                            autocomplete="off"
+                        >
+                        <button type="button" class="password-toggle" id="password-toggle">
+                            <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path class="eye-open" d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle class="eye-open" cx="12" cy="12" r="3"/>
+                                <path class="eye-closed hidden" d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/>
+                                <line class="eye-closed hidden" x1="1" y1="1" x2="23" y2="23"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="strength-meter">
+                    <div class="strength-label">
+                        <span class="strength-text">Password Strength</span>
+                        <span class="strength-score">0/10</span>
+                    </div>
+                    <div class="strength-bar-container">
+                        <div class="strength-bar" id="strength-bar"></div>
+                    </div>
+                    <div class="strength-level" id="strength-level">Enter a password to begin</div>
+                </div>
+
+                <div class="feedback-section" id="feedback-section">
+                    <div class="feedback-item hidden" id="feedback-positive">
+                        <svg class="feedback-icon success" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22,4 12,14.01 9,11.01"/>
+                        </svg>
+                        <span class="feedback-text">Great! Your password is strong.</span>
+                    </div>
+                    <div class="feedback-issues" id="feedback-issues"></div>
+                    <div class="feedback-suggestions" id="feedback-suggestions"></div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="card">
+                    <div class="card__body">
+                        <h3>Why Wi-Fi Password Security Matters</h3>
+                        <ul class="info-list">
+                            <li>Weak passwords can be cracked in minutes using modern tools</li>
+                            <li>Attackers can intercept all your internet traffic</li>
+                            <li>Default passwords are publicly known and easily exploited</li>
+                            <li>Strong passwords protect your personal data and privacy</li>
+                            <li>WPA2/WPA3 encryption is only as strong as your password</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card__body">
+                        <h3>Security Tips</h3>
+                        <ul class="tips-list">
+                            <li>Use at least 12 characters for Wi-Fi passwords</li>
+                            <li>Mix uppercase, lowercase, numbers, and symbols</li>
+                            <li>Avoid common words and predictable patterns</li>
+                            <li>Don't use personal information like names or dates</li>
+                            <li>Consider using a passphrase with random words</li>
+                            <li>Change default router passwords immediately</li>
+                            <li>Use WPA3 security if available, WPA2 minimum</li>
+                            <li>Regularly update your Wi-Fi password</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
